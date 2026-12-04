@@ -1,0 +1,16 @@
+body {
+  font-family: sans-serif;
+  max-width: 600px;
+  margin: 20px auto;
+  padding: 0 10px;
+}
+
+div,
+fieldset {
+  margin-bottom: 15px;
+}
+
+.story {
+  background-color: #f0f0f0;
+  padding: 10px;
+}
