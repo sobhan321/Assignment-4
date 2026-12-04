@@ -1,3 +1,9 @@
+/*
+Name: Sobhan Hussaini
+File: main.js
+Date: 3 December 2026
+JavaScript for the silly story generator.
+*/
 // Complete variable definitions and random functions
 
 const customName = document.getElementById("custom-name");
