@@ -10,6 +10,10 @@ body {
   overflow: hidden;
 }
 
+canvas {
+  display: block;
+}
+
 h1 {
   font-size: 2rem;
   letter-spacing: -1px;
