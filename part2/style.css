@@ -1,0 +1,39 @@
+body {
+  font-family: sans-serif;
+  max-width: 640px;
+  margin: 20px auto;
+}
+
+.full-img {
+  position: relative;
+  width: 640px;
+  height: 480px;
+}
+
+.displayed-img {
+  width: 640px;
+  height: 480px;
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 640px;
+  height: 480px;
+}
+
+button {
+  position: absolute;
+  top: 0;
+  left: 0;
+  padding: 5px 10px;
+}
+
+.thumb-bar img {
+  display: block;
+  float: left;
+  width: 20%;
+  height: 96px;
+  cursor: pointer;
+}
