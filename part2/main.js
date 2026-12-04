@@ -36,4 +36,13 @@ for (const image of images) {
   newImage.alt = image.alt;
   // Put the image inside the thumb bar
   thumbBar.appendChild(newImage);
+  // Show the image big when a thumbnail is clicked
+  newImage.addEventListener("click", updateDisplayedImage);
+}
+
+// Create the updateDisplayedImage function
+
+function updateDisplayedImage(e) {
+  displayedImage.src = e.target.src;
+  displayedImage.alt = e.target.alt;
 }
