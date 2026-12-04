@@ -1,3 +1,10 @@
+/*
+Name: Sobhan Hussaini
+File: main.js
+Date: 3 December 2026
+JavaScript for the bouncing balls.
+*/
+
 const canvas = document.querySelector("canvas");
 const ctx = canvas.getContext("2d");
 
