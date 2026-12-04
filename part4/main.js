@@ -1,8 +1,8 @@
 /*
 Name: Sobhan Hussaini
 File: main.js
-Date: 3 December 2026
-JavaScript for the bouncing balls.
+Date: 4 December 2026
+JavaScript for the bouncing balls with an evil circle.
 */
 
 const canvas = document.querySelector("canvas");
