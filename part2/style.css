@@ -11,6 +11,10 @@ body {
   margin: 20px auto;
 }
 
+h1 {
+  text-align: center;
+}
+
 .full-img {
   position: relative;
   width: 640px;
