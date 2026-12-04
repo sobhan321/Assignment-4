@@ -46,3 +46,21 @@ function updateDisplayedImage(e) {
   displayedImage.src = e.target.src;
   displayedImage.alt = e.target.alt;
 }
+
+// Make the Darken/Lighten button work
+
+btn.addEventListener("click", () => {
+  // If the button has the dark class, change the text to Lighten
+  // and make the overlay darker
+  if (btn.classList.contains("dark")) {
+    btn.textContent = "Lighten";
+    overlay.style.backgroundColor = "rgb(0 0 0 / 0.5)";
+  } else {
+    // Otherwise change the text back to Darken
+    // and make the overlay lighter
+    btn.textContent = "Darken";
+    overlay.style.backgroundColor = "rgb(0 0 0 / 0)";
+  }
+  // Switch the dark class on or off for the next click
+  btn.classList.toggle("dark");
+});
