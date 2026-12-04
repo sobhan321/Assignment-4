@@ -52,3 +52,8 @@ button {
   height: 96px;
   cursor: pointer;
 }
+
+.footer {
+  clear: both;
+  padding-top: 10px;
+}
