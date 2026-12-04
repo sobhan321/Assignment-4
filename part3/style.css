@@ -8,6 +8,7 @@ Simple styles for the bouncing balls page.
 body {
   margin: 0;
   overflow: hidden;
+  background-color: black;
 }
 
 canvas {
