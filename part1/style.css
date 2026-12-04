@@ -17,7 +17,12 @@ fieldset {
   margin-bottom: 15px;
 }
 
+button {
+  padding: 5px 10px;
+}
+
 .story {
   background-color: #f0f0f0;
   padding: 10px;
+  min-height: 40px;
 }
