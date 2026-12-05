@@ -88,6 +88,43 @@ class Ball extends Shape {
   }
 }
 
+// Defining the EvilCircle (it also gets x, y, velX, velY from Shape)
+
+class EvilCircle extends Shape {
+  constructor(x, y) {
+    super(x, y, 20, 20);
+    this.color = "white";
+    this.size = 10;
+
+    // Move the evil circle with the a, d, w and s keys
+    window.addEventListener("keydown", (e) => {
+      switch (e.key) {
+        case "a":
+          this.x -= this.velX;
+          break;
+        case "d":
+          this.x += this.velX;
+          break;
+        case "w":
+          this.y -= this.velY;
+          break;
+        case "s":
+          this.y += this.velY;
+          break;
+      }
+    });
+  }
+
+  // Drawing the evil circle (only an outline, not filled in)
+  draw() {
+    ctx.beginPath();
+    ctx.strokeStyle = this.color;
+    ctx.lineWidth = 3;
+    ctx.arc(this.x, this.y, this.size, 0, 2 * Math.PI);
+    ctx.stroke();
+  }
+}
+
 // Animating the ball
 
 // Make a place to keep all the balls and fill it with 25 balls
