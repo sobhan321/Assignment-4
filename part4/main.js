@@ -11,6 +11,10 @@ const ctx = canvas.getContext("2d");
 const width = (canvas.width = window.innerWidth);
 const height = (canvas.height = window.innerHeight);
 
+// The paragraph that shows the ball count and the count itself
+const para = document.querySelector("p");
+let count = 0;
+
 function random(min, max) {
   return Math.floor(Math.random() * (max - min + 1)) + min;
 }
@@ -153,6 +157,9 @@ class EvilCircle extends Shape {
 
         if (distance < this.size + ball.size) {
           ball.exists = false;
+          // One ball less, so update the count
+          count--;
+          para.textContent = `Ball count: ${count}`;
         }
       }
     }
@@ -178,18 +185,31 @@ while (balls.length < 25) {
   );
 
   balls.push(ball);
+  // One ball more, so update the count
+  count++;
+  para.textContent = `Ball count: ${count}`;
 }
+
+// Make the evil circle once (not on every frame)
+const evil = new EvilCircle(random(0, width), random(0, height));
 
 // The animation loop: draw, update and check collisions on every frame
 function loop() {
   ctx.fillStyle = "rgb(0 0 0 / 25%)";
   ctx.fillRect(0, 0, width, height);
 
+  // Only balls that still exist are drawn and updated
   for (const ball of balls) {
-    ball.draw();
-    ball.update();
-    ball.collisionDetect();
+    if (ball.exists) {
+      ball.draw();
+      ball.update();
+      ball.collisionDetect();
+    }
   }
+
+  evil.draw();
+  evil.checkBounds();
+  evil.collisionDetect();
 
   requestAnimationFrame(loop);
 }
