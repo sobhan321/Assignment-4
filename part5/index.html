@@ -21,61 +21,97 @@ sections. You don't need to provide your name or contact details, but
 if you do, we'll enter you into a prize draw where you'll have a chance
 to win prizes.
 
---
+<form>
+  <div class="form-section">
+    <h2>Facilities</h2>
 
-Facilities
+    <fieldset>
+      <legend>Was the porridge</legend>
+      <input type="radio" id="porridge-hot" name="porridge" value="hot" checked>
+      <label for="porridge-hot">Too hot?</label>
+      <input type="radio" id="porridge-cold" name="porridge" value="cold">
+      <label for="porridge-cold">Too cold?</label>
+      <input type="radio" id="porridge-right" name="porridge" value="right">
+      <label for="porridge-right">Just right?</label>
+    </fieldset>
 
-Was the porridge
-Too hot?
-Too cold?
-Just right?
+    <fieldset>
+      <legend>Were the beds</legend>
+      <input type="radio" id="beds-hard" name="beds" value="hard" checked>
+      <label for="beds-hard">Too hard?</label>
+      <input type="radio" id="beds-soft" name="beds" value="soft">
+      <label for="beds-soft">Too soft?</label>
+      <input type="radio" id="beds-right" name="beds" value="right">
+      <label for="beds-right">Just right?</label>
+    </fieldset>
 
-Were the beds
-Too hard?
-Too soft?
-Just right?
+    <fieldset>
+      <legend>Describe the chairs (select all you agree with)</legend>
+      <input type="checkbox" id="chairs-comfy" name="chairs" value="comfy">
+      <label for="chairs-comfy">Comfy</label>
+      <input type="checkbox" id="chairs-luxurious" name="chairs" value="luxurious">
+      <label for="chairs-luxurious">Luxurious</label>
+      <input type="checkbox" id="chairs-hitech" name="chairs" value="hitech">
+      <label for="chairs-hitech">Hi-tech</label>
+      <input type="checkbox" id="chairs-pretty" name="chairs" value="pretty">
+      <label for="chairs-pretty">Pretty</label>
+      <input type="checkbox" id="chairs-majestic" name="chairs" value="majestic">
+      <label for="chairs-majestic">Majestic</label>
+    </fieldset>
+  </div>
 
-Describe the chairs (select all you agree with)
-Comfy
-Luxurious
-Hi-tech
-Pretty
-Majestic
+  <div class="form-section">
+    <h2>About your hosts</h2>
 
---
+    <div class="separator">
+      <label for="bear">Who's your favorite bear?</label>
+      <select id="bear" name="bear">
+        <option value="papa">Papa bear</option>
+        <option value="mama">Mama bear</option>
+        <option value="junior">Junior</option>
+        <option value="dozer">Dozer</option>
+      </select>
+    </div>
 
-About your hosts
+    <div class="separator">
+      <label for="greeting">Which greeting did you prefer?</label>
+      <select id="greeting" name="greeting">
+        <option value="wave">Wave</option>
+        <option value="friendly">Friendly greeting</option>
+        <option value="growl">Growl</option>
+        <option value="claws">Claw marks in the door</option>
+      </select>
+    </div>
+  </div>
 
-Who's your favorite bear?
-Papa bear
-Mama bear
-Junior
-Dozer
+  <div class="form-section">
+    <h2>Any other feedback?</h2>
+    <label for="comments">Give us your comments</label><br>
+    <textarea id="comments" name="comments"></textarea>
+  </div>
 
-Which greeting did you prefer?
-Wave
-Friendly greeting
-Growl
-Claw marks in the door
+  <div class="form-section">
+    <h2>Your details</h2>
 
---
+    <div class="separator">
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name">
+    </div>
 
-Any other feedback?
+    <div class="separator">
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email">
+    </div>
 
-Give us your comments
+    <div class="separator">
+      <label for="phone">Phone</label>
+      <input type="tel" id="phone" name="phone">
+    </div>
+  </div>
 
---
-
-Your details
-
-Name
-Email
-Phone
-
---
-
-Submit
-
---
+  <div class="form-section">
+    <button type="submit">Submit</button>
+  </div>
+</form>
 </body>
 </html>
