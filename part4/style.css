@@ -33,4 +33,9 @@ p {
   top: 35px;
   right: 5px;
   color: #aaaaaa;
+  font-size: 18px;
+}
+
+noscript {
+  color: white;
 }
