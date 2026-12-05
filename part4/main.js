@@ -19,16 +19,26 @@ function randomRGB() {
   return `rgb(${random(0, 255)} ${random(0, 255)} ${random(0, 255)})`;
 }
 
-// Modeling a ball in our program
+// Create a Shape class (it must be above the Ball class)
 
-class Ball {
-  constructor(x, y, velX, velY, color, size) {
+class Shape {
+  constructor(x, y, velX, velY) {
     this.x = x;
     this.y = y;
     this.velX = velX;
     this.velY = velY;
+  }
+}
+
+// Modeling a ball in our program (Ball gets its x, y, velX, velY from Shape)
+
+class Ball extends Shape {
+  constructor(x, y, velX, velY, color, size) {
+    super(x, y, velX, velY);
     this.color = color;
     this.size = size;
+    // exists is false after the evil circle eats the ball
+    this.exists = true;
   }
 
   // Drawing the ball
@@ -61,10 +71,10 @@ class Ball {
     this.y += this.velY;
   }
 
-  // Adding collision detection
+  // Adding collision detection (only for balls that still exist)
   collisionDetect() {
     for (const ball of balls) {
-      if (this !== ball) {
+      if (!(this === ball) && ball.exists) {
         const dx = this.x - ball.x;
         const dy = this.y - ball.y;
         const distance = Math.sqrt(dx * dx + dy * dy);
